@@ -15,7 +15,7 @@
 
 ## 실행
 
-1. Google Drive의 내 드라이브 최상위 폴더에 대회 원본 `open.zip`을 둔다.
+1. [대회 데이터 다운로드 (open.zip, 약 523MB)](https://github.com/ninininhihi/pet-image-segmentation/releases/download/v1.0/open.zip)를 클릭한 뒤, 압축 파일을 그대로 Google Drive의 내 드라이브 최상위 폴더에 올린다.
 2. [final.ipynb](final.ipynb)를 Google Colab의 GPU 런타임에서 열고 Drive를 연결한다.
 3. 데이터 준비, 학습, 추론 셀을 순서대로 실행한다. 노트북은 `train/images`, `train/trimaps`, `test/images`를 사용한다.
 4. 제출 파일은 `/content/competition/submission.csv`, 가중치와 학습 기록은 `/content/competition/output/`에서 확인한다.
